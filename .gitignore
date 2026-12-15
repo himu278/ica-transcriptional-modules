@@ -1,0 +1,46 @@
+# data (never commit raw data)
+data/raw/
+*.xlsx
+data/**/*.csv
+
+# large generated outputs
+results/**/predictions.csv.gz
+results/synthetic/
+results/update21_synthetic/
+results/**/per_drug/
+results/**/DONE
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# R / editors / OS
+.Rhistory
+.RData
+.Rproj.user/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# credentials
+.env
+*.pem
+results/**/jobs/
+logs/

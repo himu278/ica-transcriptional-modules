@@ -1,2 +1,11 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+* text=auto eol=lf
+*.py text
+*.md text
+*.tex text
+*.bib text
+*.csv text
+*.ipynb text
+*.png binary
+*.pdf binary
+*.gz binary
+notebooks/*.ipynb linguist-documentation

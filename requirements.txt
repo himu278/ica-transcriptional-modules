@@ -1,0 +1,10 @@
+# Tested with Python 3.13 and exactly these versions.
+# If pip cannot find a version for your Python, use Python 3.12/3.13 or relax "==" to ">=".
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+openpyxl==3.1.5
+joblib==1.6.0
+pytest==9.1.1
