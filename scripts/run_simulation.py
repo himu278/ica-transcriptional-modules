@@ -1,4 +1,4 @@
-"""Simulation study (see src/icadrug/simulation.py for the data model).
+"""Simulation study (see src/icadrug/simulation.py for the data model).# 12-14-2026
 
     python scripts/run_simulation.py            # full: n in {150, 400}, g in {0, .5, 1}, 10 reps
     python scripts/run_simulation.py --quick    # 2 reps, for a check
